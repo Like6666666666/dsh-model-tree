@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Collapsible model picker",
+    "description": "Groups the composer model menu into collapsible providers: open a provider to see every model it offers, with search, keyboard navigation and reasoning levels unchanged.",
+    "detail": "docs/DETAIL.md"
+  }
+}

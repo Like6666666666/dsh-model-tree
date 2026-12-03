@@ -1,0 +1,6 @@
+# dsh-model-tree bundle layer: mount the host half once. The browser half is
+# declared by package.json's dsh.client and bound to the package-name row.
+- insert:
+    - id: dsh-model-tree
+      name: 'dsh-model-tree'
+      config: {}
