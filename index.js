@@ -1,3 +1,4 @@
+import { startUpdateCheck } from './update.js'
 /**
  * dsh-model-tree, host half.
  *
@@ -5,4 +6,6 @@
  * `dsh.client`). The empty host body only exists so the bundle has a plugin
  * row in the profile's cordis tree.
  */
-export function apply() {}
+export function apply() {
+  startUpdateCheck()
+}
