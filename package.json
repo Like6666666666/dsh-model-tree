@@ -1,7 +1,6 @@
 {
   "name": "dsh-model-tree",
   "version": "1.0.0",
-  "private": true,
   "description": "可折叠的模型选择器：对话框的模型菜单按平台分组，点开某个平台即可看到该平台可调用的全部模型。",
   "type": "module",
   "main": "index.js",
@@ -21,7 +20,8 @@
     "docs",
     "icon.svg",
     "README.md",
-    "style.css"
+    "style.css",
+    "LICENSE"
   ],
   "keywords": [
     "dsh",
@@ -42,5 +42,13 @@
         "@deepseek-ai/dsh-client-ui-model-selection"
       ]
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Like6666666666/dsh-model-tree.git"
+  },
+  "homepage": "https://github.com/Like6666666666/dsh-model-tree#readme",
+  "bugs": {
+    "url": "https://github.com/Like6666666666/dsh-model-tree/issues"
   }
 }
